@@ -1,0 +1,39 @@
+{
+  "id": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17-int8",
+  "engine": "sherpa-onnx",
+  "language": "zh",
+  "itn": true,
+  "not_default": "2025-09-09 int8 来自粤语微调，v1 不使用",
+  "license": {
+    "name": "FunASR Model Open Source License 1.1",
+    "url": "https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE",
+    "local_copy": "licenses/FunASR-MODEL_LICENSE.txt",
+    "commercial_use": "unresolved",
+    "note": "第 3 条写「仅作为参考和学习使用」，与第 2.1 条并列。安装器的阅读确认不是协议规定的下载门槛，也不是商业授权。本清单不表示付费制作或对外分发已经获确认。"
+  },
+  "source": {
+    "model_card": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17",
+    "archive_example": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models",
+    "docs": "https://k2-fsa.github.io/sherpa/onnx/sense-voice/index.html"
+  },
+  "files": [
+    {
+      "name": "model.int8.onnx",
+      "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+      "bytes": 239233841,
+      "note": "2026-11-06 在开发虚拟机核对，与 Hugging Face LFS oid 一致。权重文件不进源码包。"
+    },
+    {
+      "name": "tokens.txt",
+      "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+      "bytes": 315894
+    }
+  ],
+  "vad": {
+    "name": "silero_vad.onnx",
+    "license": "MIT",
+    "upstream": "https://github.com/snakers4/silero-vad",
+    "note": "sherpa-onnx 分发的 onnx 与上游许可是否一致，正式交付前再复核。v1 不使用 ten-vad。未安装时只做 25 秒硬切分，并在元数据里标明 vad_engine=hard_split_only。"
+  },
+  "install_dir": "<数据目录>/models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/"
+}

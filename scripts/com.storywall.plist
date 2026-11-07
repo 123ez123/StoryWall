@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.storywall</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>WorkingDirectory</key>
+  <string>__HOME__/StoryWall/app/backend</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/StoryWall/app/backend/.venv/bin/python</string>
+    <string>-m</string>
+    <string>app.cli</string>
+    <string>serve</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>STORYWALL_HOST</key>
+    <string>127.0.0.1</string>
+    <key>STORYWALL_PORT</key>
+    <string>47231</string>
+    <key>STORYWALL_ENV</key>
+    <string>prod</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>__HOME__/Library/Logs/StoryWall.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/StoryWall.err</string>
+</dict>
+</plist>
